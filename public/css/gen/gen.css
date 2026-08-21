@@ -1,0 +1,8 @@
+.rfid {
+    position: absolute;
+    left: -9999px;
+}
+
+button {
+    margin: 1px;
+}

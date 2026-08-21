@@ -4,3 +4,5 @@ Criar a rota /forgot-password (Esqueceu a senha)
 Criar função para excluir os tokens que não estão marcados com remember da tabela user_sessions
 
 Criar organizações: Membros podem criar organizações, além das padrões que existem. Cada organização pode dominar coordenadas na rede e cobrar taxas para quem para nelas
+
+Quando o usuário spawnar, ele deve ter um painel para caminhar e deve spawnar na posição 0
