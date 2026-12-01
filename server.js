@@ -6,11 +6,9 @@ const ejs = require('ejs')
 const session = require('express-session')
 const MySQLStore = require('express-mysql-session')(session)
 
-const genRoutes = require('./routes/gen/gen')
-const phoneInfoRoutes = require('./routes/Phone/getinfo')
-const loginRoutes = require('./routes/gen/login')
-const registerRoutes = require('./routes/gen/register')
-const adminRoutes = require('./routes/base/admin')
+// START FUNCTIONS
+
+require('./functions/ship/startfunctions')
 
 const port = config.server.port
 
@@ -42,12 +40,6 @@ app.use(express.static(__dirname + '/public'))
 
 app.use(BodyParser.urlencoded({extended: false}))
 app.use(BodyParser.json())
-
-app.use('/admin', adminRoutes)
-app.use('/register', registerRoutes)
-app.use('/login', loginRoutes)
-app.use('/', genRoutes)
-app.use('/phone', phoneInfoRoutes)
 
 server.listen(port, () => {
     console.log('Servidor online na porta ' + port)
